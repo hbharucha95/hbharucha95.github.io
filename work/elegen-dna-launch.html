@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launching Two Net-New DNA Products at Elegen Bio — Harsh Bharucha</title>
+<meta name="description" content="Case study: owning the end-to-end product lifecycle for two net-new DNA product launches — making biological validation legible to non-expert customers and de-risking the launch with a phased rollout.">
+<meta name="theme-color" content="#0B0D10">
+<meta name="color-scheme" content="dark">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Launching Two Net-New DNA Products at Elegen Bio">
+<meta property="og:description" content="Making biological validation legible to non-expert customers, and de-risking a launch with a phased rollout.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B0D10'/%3E%3Ctext x='32' y='42' font-family='ui-monospace,SFMono-Regular,Menlo,monospace' font-size='26' font-weight='600' fill='%234ADE9B' text-anchor='middle'%3EHB%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="../index.html" class="monogram" aria-label="Harsh Bharucha — home">HB</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#work"><span aria-hidden="true">←</span> Back to work</a>
+      <a href="mailto:hbharucha95@gmail.com" class="nav-cta">Email</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+
+  <section class="cs-header">
+    <div class="wrap">
+      <div class="cs-idx">Case Study 01</div>
+      <h1>Launching Two Net-New DNA Products at Elegen Bio</h1>
+
+      <div class="cs-meta">
+        <span><span class="k">Role</span> &nbsp;<span class="v">Product Manager</span></span>
+        <span><span class="k">Company</span> &nbsp;<span class="v">Elegen Bio</span></span>
+      </div>
+
+      <div class="cs-team">
+        <span class="cs-team-label">Partnered with</span>
+        <span class="tag">Engineering</span>
+        <span class="tag">QA</span>
+        <span class="tag">UX</span>
+        <span class="tag">R&amp;D Scientists</span>
+        <span class="tag">Bioinformatics</span>
+        <span class="tag">Sales</span>
+        <span class="tag">Marketing</span>
+        <span class="tag">Operations</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-body">
+    <div class="wrap">
+
+      <h2 class="reveal"><span class="h2-idx">01</span>The Challenge</h2>
+      <div class="reveal">
+        <p>Elegen Bio's platform enables customers to design and order custom DNA at scale. To grow the business, leadership set out to introduce two net-new DNA product offerings — including IVT Ready DNA — expanding what customers could order through the platform.</p>
+        <p>Doing this well meant translating genuinely complex scientific and manufacturing workflows into a software experience that non-expert customers could use without friction, while managing real risk: manufacturing capacity, biological validation requirements, and the possibility of a rocky launch if the process wasn't ready for volume.</p>
+      </div>
+
+      <h2 class="reveal"><span class="h2-idx">02</span>My Role</h2>
+      <div class="reveal">
+        <p>I owned the end-to-end product lifecycle for the software capabilities behind both launches — from discovery through delivery — partnering directly with R&amp;D scientists, bioinformatics, Engineering, QA, UX, and Operations to turn lab-level scientific and manufacturing requirements into an intuitive customer-facing experience. I also owned roadmap planning for this work within Elegen's biannual planning cycles, and authored the product requirements, user stories, and acceptance criteria that enabled predictable delivery.</p>
+      </div>
+
+      <h2 class="reveal"><span class="h2-idx">03</span>Decision Point 1 — Making biological complexity legible to customers</h2>
+      <div class="reveal">
+        <p>The IVT Ready DNA product came with a set of biological requirements that customer-submitted sequences had to satisfy before Elegen could synthesize them — validated by a machine learning rules engine owned by the bioinformatics team. The open question: how do you surface a failed biological validation to a customer in a way they can actually act on, without requiring them to understand the underlying science?</p>
+        <p>Rather than treating this as a bioinformatics problem that the portal would simply display pass/fail results for, I scoped it as an integration problem. I worked with bioinformatics and engineering to build an API connecting the rules engine directly to the online ordering portal. When a sequence failed validation, the API returned structured error states, which we translated into plain-language messages pinpointing exactly what requirement wasn't met and where in the sequence the issue was — so customers could fix and resubmit without needing to contact support or guess.</p>
+        <p>That decision — treating this as "surface the <em>right</em> information clearly" rather than "surface <em>more</em> information" — was what made a fairly deep scientific constraint usable for a non-expert customer.</p>
+      </div>
+
+      <h2 class="reveal"><span class="h2-idx">04</span>Decision Point 2 — De-risking volume through a phased launch</h2>
+      <div class="reveal">
+        <p>Rather than launching both DNA products directly to general availability, Elegen's leadership opted for a phased rollout: an early access program of roughly 100 customers, run for about a month, before opening the products to all customers. The goal was to validate the full pipeline — software, ordering flow, and manufacturing — against real order volume before scaling, rather than discovering process gaps at full scale.</p>
+        <p>This phase paid off in ways that were hard to predict upfront. Much of what surfaced wasn't in the manufacturing pipeline itself but in the customer-facing UX — for example, refining the wording of the sequence-validation error states described above, based on how real customers actually responded to them rather than how we assumed they would. Those are the kinds of gaps that are nearly invisible in internal QA and only show up once real customers are moving real orders through the system.</p>
+        <p>By the time we moved to general availability, we'd resolved a set of these smaller-but-real issues — meaning the wider launch happened on a system that had already been tested against actual customer behavior, not just internal assumptions.</p>
+      </div>
+
+      <h2 class="reveal"><span class="h2-idx">05</span>What Shipped</h2>
+      <ul class="cs-list reveal">
+        <li>An API integrating bioinformatics' ML-based sequence validation rules engine into the online ordering portal, with user-friendly error messaging guiding customers to fix invalid sequences</li>
+        <li>A phased go-to-market: a ~100-customer early access program followed by general availability roughly a month later</li>
+        <li>Software capabilities enabling customers to order two newly introduced DNA product offerings, including IVT Ready DNA</li>
+      </ul>
+
+      <div class="outcome reveal">
+        <h2>Outcome</h2>
+        <div class="outcome-metrics">
+          <div class="outcome-metric">
+            <div class="val">20%</div>
+            <div class="lbl">increase in revenue month over month following launch</div>
+          </div>
+          <div class="outcome-metric">
+            <div class="val">~100</div>
+            <div class="lbl">customers in the early access program that preceded general availability</div>
+          </div>
+        </div>
+        <ul class="cs-list">
+          <li>Customers successfully ordered the newly introduced offerings following launch</li>
+          <li>The early access phase surfaced and resolved UX issues — including validation error-state clarity — before they reached the full customer base</li>
+        </ul>
+      </div>
+
+      <div class="reflection reveal">
+        <div class="rq-label">Reflection</div>
+        <p>This project reflects the kind of work I enjoy most: taking deep technical and scientific complexity and turning it into something simple enough for a customer to trust and act on — while also building in the right checkpoints to catch what internal testing alone can't.</p>
+      </div>
+
+      <nav class="cs-nav" aria-label="Case study navigation">
+        <a href="../index.html#work" class="contact-secondary"><span aria-hidden="true">←</span> All work</a>
+        <a href="activate-care-cdm.html" class="cs-nav-next">
+          <div class="cs-nav-label">Next case study <span aria-hidden="true">→</span></div>
+          <div class="cs-nav-title">Building a Common Data Model for Fragmented Healthcare Data</div>
+        </a>
+      </nav>
+
+    </div>
+  </section>
+
+</article>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>Harsh Bharucha · Product Manager</div>
+    <div class="footer-links">
+      <a href="mailto:hbharucha95@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/harsh-bharucha/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building a Common Data Model for Fragmented Healthcare Data — Harsh Bharucha</title>
+<meta name="description" content="Case study: unifying fragmented patient data into a single OMOP-based canonical model — 35% faster reporting, 42% fewer data quality issues, and the foundation for AI and analytics.">
+<meta name="theme-color" content="#0B0D10">
+<meta name="color-scheme" content="dark">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Building a Common Data Model for Fragmented Healthcare Data">
+<meta property="og:description" content="Choosing an established standard over a custom schema — and why the slower option was the faster one.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B0D10'/%3E%3Ctext x='32' y='42' font-family='ui-monospace,SFMono-Regular,Menlo,monospace' font-size='26' font-weight='600' fill='%234ADE9B' text-anchor='middle'%3EHB%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="../index.html" class="monogram" aria-label="Harsh Bharucha — home">HB</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#work"><span aria-hidden="true">←</span> Back to work</a>
+      <a href="mailto:hbharucha95@gmail.com" class="nav-cta">Email</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+
+  <section class="cs-header">
+    <div class="wrap">
+      <div class="cs-idx">Case Study 02</div>
+      <h1>Building a Common Data Model for Fragmented Healthcare Data</h1>
+
+      <div class="cs-meta">
+        <span><span class="k">Role</span> &nbsp;<span class="v">Product Manager</span></span>
+        <span><span class="k">Company</span> &nbsp;<span class="v">Activate Care</span></span>
+      </div>
+
+      <div class="cs-team">
+        <span class="cs-team-label">Partnered with</span>
+        <span class="tag">Engineering</span>
+        <span class="tag">Data Science</span>
+        <span class="tag">Analytics</span>
+        <span class="tag">Executive Stakeholders</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-body">
+    <div class="wrap">
+
+      <h2 class="reveal"><span class="h2-idx">01</span>The Challenge</h2>
+      <div class="reveal">
+        <p>At Activate Care, patient and care data lived across multiple disparate repositories — there was no single source of truth for a patient, their care activities, or how their records were represented. This fragmentation made reporting slower and less reliable, and stood in the way of the more advanced analytics and AI capabilities Activate Care wanted to build on top of the platform.</p>
+      </div>
+
+      <h2 class="reveal"><span class="h2-idx">02</span>My Role</h2>
+      <div class="reveal">
+        <p>I was responsible for building a Common Data Model in a centralized data warehouse that would unify this fragmented data into a single canonical structure. This meant owning the definition of what the canonical entities and relationships needed to be, working across Engineering and cross-functional stakeholders to reconcile how core concepts — starting with "patient" — were represented differently across source systems, and driving the data warehouse build that consolidated everything into one consistent model.</p>
+      </div>
+
+      <h2 class="reveal"><span class="h2-idx">03</span>Decision Point — Standard vs. custom for the Common Data Model</h2>
+      <div class="reveal">
+        <p>One of the first real choices in building the Common Data Model was what schema to harmonize everything into. The team could have designed a proprietary model tailored exactly to Activate Care's own data — which might have been faster to stand up initially — or adopted an established external standard and done the harder work of mapping existing systems into it.</p>
+        <p>We chose <strong>OMOP</strong>, an established healthcare data standard, rather than building something custom. The reasoning: a proprietary schema would only ever be as good as our own initial assumptions about how patient and care data should be structured, while healthcare data models tend to reveal new edge cases over time. An established standard like OMOP had already absorbed years of real-world healthcare data modeling problems we hadn't yet encountered, meaning it would hold up better as new data sources and use cases were added. It also meant the resulting warehouse would be easier to integrate with outside partners and tools, and easier for new hires already familiar with OMOP to ramp up on, rather than requiring everyone to learn a bespoke internal model.</p>
+        <p>It was a relatively uncontested call once framed this way — but it's a good example of choosing the option that costs more upfront (mapping into an established external schema instead of designing one from scratch) because it pays off in durability and interoperability down the line, rather than optimizing purely for short-term build speed.</p>
+      </div>
+
+      <h2 class="reveal"><span class="h2-idx">04</span>What Shipped</h2>
+      <ul class="cs-list reveal">
+        <li>A centralized data warehouse harmonizing previously fragmented patient and care data into a single OMOP-based canonical model</li>
+        <li>Defined canonical entities and relationships (starting with "patient") reconciled across multiple disparate source systems</li>
+      </ul>
+
+      <div class="outcome reveal">
+        <h2>Outcome</h2>
+        <div class="outcome-metrics">
+          <div class="outcome-metric">
+            <div class="val">35%</div>
+            <div class="lbl">faster reporting, measured by open ticket time</div>
+          </div>
+          <div class="outcome-metric">
+            <div class="val">42%</div>
+            <div class="lbl">fewer data quality issues, measured by data bug tickets month over month</div>
+          </div>
+        </div>
+        <ul class="cs-list">
+          <li>Laid the data foundation needed to support Activate Care's broader AI, machine learning, and analytics initiatives</li>
+        </ul>
+      </div>
+
+      <div class="reflection reveal">
+        <div class="rq-label">Reflection</div>
+        <p>This project reinforced a lesson I carry into every platform-level decision: the option that looks slower upfront — adopting an established standard instead of building something custom — is often the one that actually moves faster once you account for the rework, integration friction, and edge cases a bespoke solution eventually runs into. Good platform work is as much about durability as it is about speed to the first version.</p>
+      </div>
+
+      <nav class="cs-nav" aria-label="Case study navigation">
+        <a href="elegen-dna-launch.html" class="cs-nav-next">
+          <div class="cs-nav-label"><span aria-hidden="true">←</span> Previous case study</div>
+          <div class="cs-nav-title">Launching Two Net-New DNA Products at Elegen Bio</div>
+        </a>
+        <a href="../index.html#work" class="contact-secondary">All work <span aria-hidden="true">→</span></a>
+      </nav>
+
+    </div>
+  </section>
+
+</article>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>Harsh Bharucha · Product Manager</div>
+    <div class="footer-links">
+      <a href="mailto:hbharucha95@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/harsh-bharucha/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/main.js"></script>
+</body>
+</html>
